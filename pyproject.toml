@@ -10,5 +10,8 @@ requires-python = ">=3.10"
 authors = [{ name = "Liu Zewen" }]
 readme = "README.md"
 
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
 [tool.setuptools]
 packages = ["gym"]
